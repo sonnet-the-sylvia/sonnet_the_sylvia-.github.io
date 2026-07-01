@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>图文示例：一次周末散步 · Sylvia 的博客</title>
+  <meta name="description" content="用一篇图文并茂的文章，演示公众号推文那样的排版。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="site-title" href="../index.html">Sylvia<span>.</span></a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="../about.html">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a class="back-link" href="../index.html">← 返回首页</a>
+
+    <article class="article">
+      <header class="article__header">
+        <h1 class="article__title">图文示例：一次周末散步</h1>
+        <div class="article__meta">2026-06-28 <span class="tag">生活</span></div>
+      </header>
+
+      <div class="article__content">
+        <p>周末的下午，天气刚好。我沿着河边走了很久，把看到的一些画面拍了下来，也顺手记下当时的心情。这篇文章就用来演示"文字 + 图片"的排版方式。</p>
+
+        <figure>
+          <img src="../assets/images/sample-2.svg" alt="河边的傍晚" />
+          <figcaption>河边的傍晚，光线很温柔。</figcaption>
+        </figure>
+
+        <p>写推文时，通常是一段文字介绍场景，然后紧跟一张配图。图片会自动撑满正文宽度，并保持圆角，读起来很舒服。</p>
+
+        <h2>关于配图</h2>
+        <p>你可以把图片文件放进 <code>assets/images/</code> 文件夹，然后在文章里用 <code>&lt;img&gt;</code> 引用它。想要图片下方带一句说明，就用 <code>&lt;figure&gt;</code> 配 <code>&lt;figcaption&gt;</code>，像上面那样。</p>
+
+        <figure>
+          <img src="../assets/images/sample-1.svg" alt="另一张示例图" />
+          <figcaption>再放一张图，中间穿插文字即可。</figcaption>
+        </figure>
+
+        <p>就这样，一段文字、一张图，交替往下排，就能得到接近公众号推文的阅读体验了。</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Sylvia · 由 GitHub Pages 托管</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

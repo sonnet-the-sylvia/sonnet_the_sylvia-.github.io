@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- 改成你的文章标题 -->
+  <title>文章标题 · Sylvia 的博客</title>
+  <meta name="description" content="一句话摘要" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="site-title" href="../index.html">Sylvia<span>.</span></a>
+      <nav class="site-nav">
+        <a href="../index.html">首页</a>
+        <a href="../about.html">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a class="back-link" href="../index.html">← 返回首页</a>
+
+    <article class="article">
+      <header class="article__header">
+        <!-- 改成你的标题、日期和分类标签 -->
+        <h1 class="article__title">文章标题</h1>
+        <div class="article__meta">2026-07-01 <span class="tag">随笔</span></div>
+      </header>
+
+      <div class="article__content">
+        <!-- 正文从这里开始。一段文字用一个 <p> 包起来。 -->
+        <p>在这里写你的第一段文字。</p>
+
+        <!-- 插入一张图片（带说明文字）： -->
+        <figure>
+          <img src="../assets/images/你的图片.jpg" alt="图片描述" />
+          <figcaption>图片下方的说明文字（可删）。</figcaption>
+        </figure>
+
+        <p>继续写下一段文字，可以文字、图片交替往下排。</p>
+
+        <!-- 小标题： -->
+        <h2>一个小标题</h2>
+        <p>标题下面的内容。</p>
+
+        <!-- 引用块： -->
+        <blockquote>这是一段引用或想强调的话。</blockquote>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Sylvia · 由 GitHub Pages 托管</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

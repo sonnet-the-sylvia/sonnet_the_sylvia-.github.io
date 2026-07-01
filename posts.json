@@ -1,0 +1,18 @@
+[
+  {
+    "title": "第一篇：开始记录",
+    "url": "posts/2026-07-01-hello.html",
+    "date": "2026-07-01",
+    "tag": "随笔",
+    "thumb": "assets/images/sample-1.svg",
+    "excerpt": "这是这个博客的第一篇文章。介绍一下我为什么想搭一个属于自己的角落，用来存放文字和图片。"
+  },
+  {
+    "title": "图文示例：一次周末散步",
+    "url": "posts/2026-06-28-walk.html",
+    "date": "2026-06-28",
+    "tag": "生活",
+    "thumb": "assets/images/sample-2.svg",
+    "excerpt": "用一篇图文并茂的文章，演示公众号推文那样的排版：一段文字、一张配图、再配上一句说明。"
+  }
+]
