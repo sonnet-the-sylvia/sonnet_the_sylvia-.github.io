@@ -16,6 +16,63 @@
     "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
 }
 
+/* ---------- Dark theme palette ---------- */
+/* Shared dark values, reused by both auto (system) and manual dark mode. */
+:root[data-theme="dark"] {
+  --bg: #16181c;
+  --bg-soft: #1f2228;
+  --text: #e6e6e6;
+  --text-soft: #9aa0a6;
+  --border: #2c2f36;
+  --accent: #e2795f;
+  --accent-soft: #3a2a25;
+}
+
+/* Auto: follow the system setting when the user hasn't chosen manually. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #16181c;
+    --bg-soft: #1f2228;
+    --text: #e6e6e6;
+    --text-soft: #9aa0a6;
+    --border: #2c2f36;
+    --accent: #e2795f;
+    --accent-soft: #3a2a25;
+  }
+}
+
+/* Smooth transition when toggling */
+body,
+.site-header,
+.site-footer,
+.post-card__thumb {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-soft);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  margin-left: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.theme-toggle:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 * {
   box-sizing: border-box;
 }
